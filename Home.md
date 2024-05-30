@@ -1,4 +1,4 @@
-# :notebook_with_decorative_cover: Quick Guide
+# 📔 Quick Guide
 
 Guidance for new members.
 
