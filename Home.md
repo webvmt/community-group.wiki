@@ -27,6 +27,6 @@ Add WebVMT content to your own video with our free [GPX import tool](https://web
 
 Our community group is free to join, so please show your support by giving us a :star: using the button at the top right of [repo page](..). Get involved and help us make our community stronger.
 
-## 📦 W3C Community Group Archive
+## 📦 W3C Archive
 
-We've migrated here from the [W3C WebVMT Community Group](https://www.w3.org/community/webvmt-cg/) which is now closed.
+We've migrated here from the [W3C WebVMT Community Group](https://www.w3.org/community/webvmt-cg/) which has been archived.
